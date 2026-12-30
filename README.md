@@ -29,3 +29,8 @@ Copyright (c) 2026 Dominik Messerschmidt (Customparts57)
 | Sensor Selection | Widgets & Gauges | Metrics |
 | :---: | :---: | :---: |
 | ![Sensors](screenshots/03_sensors_dropdown.png) | ![Widgets](screenshots/04_widgets_dropdown.png) | ![Metrics](screenshots/05_metrics_dropdown.png) |
+
+## Credits & Acknowledgments
+* **Fan LCD USB Protocol (43a8:0e61):** Based on the reverse-engineered jonsbo_fan_lib by [purplebrain23](https://github.com) (jonsbo-tf3-linux-driver, MIT License), adapted and ported to Windows with pyusb & libusb.
+* **Pump LCD Protocol (480x640):** Inspired by the community [turing-smart-screen-python](https://github.com) serial/USB protocol.
+* **Windows USB Driver Note:** The libusb runtime is bundled inside JonsboLiveDashboard.exe. On Windows, the Jonsbo USB display interfaces must use a **WinUSB** driver (via the official Jonsbo software/driver or [Zadig](https://akeo.ie)).
