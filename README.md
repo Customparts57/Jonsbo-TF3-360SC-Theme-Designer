@@ -18,7 +18,7 @@ Found a bug or have a feature request? Open an **Issue** in this repository!
 [![Support on Ko-fi](https://img.shields.io/badge/Support%20on-Ko--fi-ff5e5b?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/customparts57)
 
 ---
-Copyright (c) 2026 Dominik Messerschmidt (Customparts57)
+Copyright (c) 2026 Customparts57
 
 ## Screenshots
 
