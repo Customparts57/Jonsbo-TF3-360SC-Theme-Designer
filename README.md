@@ -8,15 +8,15 @@ A lightweight, real-time telemetry dashboard and visual theme designer for the *
 
 | Standard Layout (0 deg) & Brightness | Rotated Layout (90 deg Front Fans & Landscape Pump) |
 | :---: | :---: |
-| ![Main Overview](screenshots/01_main_overview.png) | ![Rotated Layout](screenshots/02_rotated_90deg.png) |
+| ![Main Overview](screenshots_v1.1/01_main_overview.png) | ![Rotated Layout](screenshots_v1.1/02_rotated_90deg.png) |
 
 | Sensor Selection | Widgets & Gauges | Metrics |
 | :---: | :---: | :---: |
-| ![Sensors](screenshots/03_sensors_dropdown.png) | ![Widgets](screenshots/04_widgets_dropdown.png) | ![Metrics](screenshots/05_metrics_dropdown.png) |
+| ![Sensors](screenshots_v1.1/03_sensors_dropdown.png) | ![Widgets](screenshots_v1.1/04_widgets_dropdown.png) | ![Metrics](screenshots_v1.1/05_metrics_dropdown.png) |
 
 | Built-in Presets & Hardware `display_off` | Direct Numeric Input & Hardware Dimming |
 | :---: | :---: |
-| ![Presets & Display Off](screenshots/06_presets_display_off.png) | ![Manual Input & Brightness](screenshots/07_brightness_manual_input.png) |
+| ![Presets & Display Off](screenshots_v1.1/06_presets_display_off.png) | ![Manual Input & Brightness](screenshots_v1.1/07_brightness_manual_input.png) |
 
 ---
 
