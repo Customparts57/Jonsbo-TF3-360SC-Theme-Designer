@@ -27,4 +27,4 @@ A lightweight, real-time telemetry dashboard and visual drag-and-drop theme desi
 
 ---
 
-☕ **Support this free project:** [https://ko-fi.com](https://ko-fi.com)
+☕ **Support this free project:** [https://ko-fi.com](https://ko-fi.com/customparts57)
