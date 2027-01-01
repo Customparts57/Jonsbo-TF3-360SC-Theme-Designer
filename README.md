@@ -5,7 +5,7 @@ A lightweight, real-time telemetry dashboard and visual drag-and-drop theme desi
 ## Screenshots (v1.2)
 
 | Overview & Per-Element Colors | Sensor & Widget Selection | Custom Color Picker |
-| :---: | :---: | :---: |
+| [Overview](screenshots_v1.2/01_designer_overview_v1.2.png) | [Widgets](screenshots_v1.2/03_widget_dropdown_v1.2.png) | [Color Picker](screenshots_v1.2/04_element_color_picker_v1.2.png) |
 |  |  |  |
 
 ## What is New in v1.2
@@ -23,4 +23,4 @@ A lightweight, real-time telemetry dashboard and visual drag-and-drop theme desi
 
 ---
 
-Support this free project: ko-fi.com
+Support this free project: [ko-fi.com](https://ko-fi.com/customparts57)
